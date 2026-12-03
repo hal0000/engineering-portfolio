@@ -1,39 +1,61 @@
 # Halil Mentes
 
-**Full-stack XR and platform engineer**
+**Full-stack XR and platform engineering · EVE Browser at Volucap**
 
-I lead engineering for EVE Browser at Volucap, covering the backend, Unity and native clients, volumetric media, and cross-platform delivery.
+[Interactive portfolio](https://hal0000.github.io/engineering-portfolio/) · [Portfolio website](https://halilmentes.com/) · [LinkedIn](https://www.linkedin.com/in/halilmentes/)
 
-[Live GitHub contributions](https://github.com/hal0000#js-contribution-activity-description) · [Portfolio website](https://halilmentes.com/) · [LinkedIn](https://www.linkedin.com/in/halilmentes/)
+## GitHub contributions
 
-## GitHub activity
+[![Daily GitHub contributions over the last 31 days](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hal0000&hide_border=true&hide_title=true&bg_color=111a17&color=d1e5d9&line=70d8a2&point=9aeabb&area=true)](https://github.com/hal0000#js-contribution-activity-description)
 
-[![Daily GitHub contributions over the last 31 days](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hal0000&hide_border=true&hide_title=true&bg_color=0d1117&color=e6edf3&line=3fb950&point=56d364&area=true)](https://github.com/hal0000#js-contribution-activity-description)
+[Live year view on GitHub](https://github.com/hal0000#js-contribution-activity-description) · [Year and 90-day views in the interactive portfolio](https://hal0000.github.io/engineering-portfolio/#activity)
 
-## Current work · EVE Browser
+## EVE Browser · Volucap
 
-| Engineering area | Scope |
+I lead engineering for EVE Browser across backend services, Unity and native clients, volumetric media, and cross-platform delivery.
+
+| Engineering area | What I build |
 | --- | --- |
 | **Backend and DevOps** | TypeScript and JavaScript services, shared API contracts, CI/CD, deployment and release operations. |
 | **Unity and native clients** | Unity/C# playback and interaction, native integration, and builds across desktop, mobile and XR. |
 | **Volumetric media** | Codec development, GPU shaders in HLSL and ShaderLab, and real-time playback. |
-| **Platform delivery** | PC VR, Steam, PICO, Meta Quest and Meta Horizon Store, macOS, iOS, Android and Google Play. |
+| **Platform delivery** | PICO, PC VR, Steam, Meta Quest and Horizon Store, macOS, iOS, Android and Google Play. |
 
-I use AI agents for codebase investigation, implementation and verification. I’m responsible for the architecture, code reviews, integrations and release decisions. [Volucap](https://volucap.com/)
+I use AI agents for codebase investigation, implementation and verification. I own the architecture, code reviews, integrations and release decisions. [Volucap](https://volucap.com/)
 
-## Previous experience
+## Storm Warfare · Janus Interactive
 
-### Janus Interactive · Senior Game Developer
+<img src="https://stormwarfare.com/images/site-main-welcome_v4.jpg" width="600" alt="Official Storm Warfare key art" />
 
+**Senior Game Developer · UI and tooling engineering**  
 *June 2022 – May 2025*
 
-Designed core gameplay systems and deterministic client–server synchronization for turn-based multiplayer. Built UI frameworks and production tooling, and mentored junior engineers. [Storm Warfare](https://stormwarfare.com/)
+- **Gameplay** · Designed modular, data-driven systems and state machines for turn-based multiplayer.
+- **Network synchronization** · Engineered deterministic client–server synchronization for turn sequencing and consistent game state.
+- **UI and production tooling** · Built reusable Unity UI and data binding, developed tools for animation and content workflows, profiled performance, and mentored junior engineers.
 
-### Digitoy Games · Game Developer
+[![Epic Games Store](https://img.shields.io/badge/Epic%20Games%20Store-30343B?logo=epicgames&logoColor=white&style=flat)](https://store.epicgames.com/en-US/p/storm-warfare-416c11) [![Steam · Coming soon](https://img.shields.io/badge/Steam%20%C2%B7%20Coming%20soon-3D4853?logo=steam&logoColor=white&style=flat)](https://stormwarfare.com/) · [Official game site](https://stormwarfare.com/)
 
+## Digitoy Games
+
+**Game Developer · Engine, multiplayer, tools and live games**  
 *November 2019 – June 2022*
 
-Contributed to the in-house C/C# engine and improved cross-platform rendering. Built real-time multiplayer and UI systems and led development and deployment across eight live multiplayer games. [Portfolio website](https://halilmentes.com/)
+- **Engine and rendering** · Contributed to the in-house C/C# engine and improved draw calls, frame buffering and shader performance across platforms.
+- **Multiplayer and UI** · Built client–server synchronization, modular MVVM UI with data binding, and tools for designers and animation.
+- **Live delivery** · Led development and deployment across eight live multiplayer titles, including weekly content updates and gameplay features.
+
+### Selected Digitoy games
+
+| | Game | Stores and community |
+| :---: | --- | --- |
+| <img src="https://halilmentes.com/static/okeyextra-logo.jpg" width="52" height="52" alt="" /> | **Okey Extra** | [![Google Play](https://img.shields.io/badge/Google%20Play-21603B?logo=googleplay&logoColor=white&style=flat)](https://play.google.com/store/apps/details?id=com.digitoygames.okeyextra) [![App Store](https://img.shields.io/badge/App%20Store-17589A?logo=appstore&logoColor=white&style=flat)](https://apps.apple.com/tr/app/okey-extra/id990927796) [![Facebook](https://img.shields.io/badge/Facebook-214F90?logo=facebook&logoColor=white&style=flat)](https://www.facebook.com/okeyexxtra/) |
+| <img src="https://halilmentes.com/static/101extra-logo.jpg" width="52" height="52" alt="" /> | **101 Okey Extra** | [![Google Play](https://img.shields.io/badge/Google%20Play-21603B?logo=googleplay&logoColor=white&style=flat)](https://play.google.com/store/apps/details?id=com.digitoygames.yuzbirextra) [![App Store](https://img.shields.io/badge/App%20Store-17589A?logo=appstore&logoColor=white&style=flat)](https://apps.apple.com/tr/app/101-y%C3%BCzbir-okey-extra/id1141423781) [![Facebook](https://img.shields.io/badge/Facebook-214F90?logo=facebook&logoColor=white&style=flat)](https://www.facebook.com/101extraokey/) |
+| <img src="https://halilmentes.com/static/ginrummyextra-logo.jpg" width="52" height="52" alt="" /> | **Gin Rummy Extra** | [![Google Play](https://img.shields.io/badge/Google%20Play-21603B?logo=googleplay&logoColor=white&style=flat)](https://play.google.com/store/apps/details?id=com.digitoygames.ginrummy) [![App Store](https://img.shields.io/badge/App%20Store-17589A?logo=appstore&logoColor=white&style=flat)](https://apps.apple.com/us/app/gin-rummy-extra-multiplayer/id1447807669) |
+| <img src="https://halilmentes.com/static/canokey-logo.jpg" width="52" height="52" alt="" /> | **Can Okey** | [![Google Play](https://img.shields.io/badge/Google%20Play-21603B?logo=googleplay&logoColor=white&style=flat)](https://play.google.com/store/apps/details?id=com.digitoygames.canokey) [![Facebook](https://img.shields.io/badge/Facebook-214F90?logo=facebook&logoColor=white&style=flat)](https://www.facebook.com/0keycan/) |
+| <img src="https://halilmentes.com/static/pokerextra-logo.jpg" width="52" height="52" alt="" /> | **Poker Extra** | [![Google Play](https://img.shields.io/badge/Google%20Play-21603B?logo=googleplay&logoColor=white&style=flat)](https://play.google.com/store/apps/details?id=com.digitoygames.pokerextra) [![App Store](https://img.shields.io/badge/App%20Store-17589A?logo=appstore&logoColor=white&style=flat)](https://apps.apple.com/tr/app/poker-extra-texas-holdem/id1047562049) |
+| <img src="https://halilmentes.com/static/tekel-logo.jpg" width="52" height="52" alt="" /> | **Tekel Okey** | [![Google Play](https://img.shields.io/badge/Google%20Play-21603B?logo=googleplay&logoColor=white&style=flat)](https://play.google.com/store/apps/details?id=com.digitoygames.tekelokey2) [![App Store](https://img.shields.io/badge/App%20Store-17589A?logo=appstore&logoColor=white&style=flat)](https://apps.apple.com/tr/app/okey-tekel-okey/id681105354) |
+| <img src="https://halilmentes.com/static/rakkip-logo.jpg" width="52" height="52" alt="" /> | **Rakkip Okey** | [![Google Play](https://img.shields.io/badge/Google%20Play-21603B?logo=googleplay&logoColor=white&style=flat)](https://play.google.com/store/apps/details?id=com.digitoygames.rakkip) |
 
 ## Selected public code
 

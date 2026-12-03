@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Halil Mentes leads engineering for EVE Browser at Volucap. Live GitHub activity, technical work, and shipped games.">
+  <meta name="theme-color" content="#111a17">
+  <title>Halil Mentes · Engineering Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="./portfolio.css">
+  <script type="module" src="./portfolio.js"></script>
+</head>
+<body>
+  <a class="skip" href="#activity">Skip to GitHub activity</a>
+  <header class="masthead wrap">
+    <div>
+      <h1>Halil Mentes</h1>
+      <p>Full-stack XR and platform engineering</p>
+    </div>
+    <nav aria-label="Portfolio navigation">
+      <a href="#work">Work</a>
+      <a href="https://github.com/hal0000">GitHub</a>
+      <a class="nav-action" href="https://github.com/hal0000/engineering-portfolio#readme">README ↗</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="activity" id="activity" aria-labelledby="activity-title">
+      <div class="activity-intro">
+        <div>
+          <h2 id="activity-title">GitHub contributions</h2>
+          <p class="activity-total" id="activity-total" aria-live="polite">Loading</p>
+          <p class="activity-period" id="activity-period">Past year</p>
+        </div>
+        <div class="activity-actions">
+          <div class="range-switch" role="group" aria-label="Contribution range">
+            <button type="button" data-range-button="year" aria-pressed="true" disabled>Past year</button>
+            <button type="button" data-range-button="90" aria-pressed="false" disabled>90 days</button>
+          </div>
+          <a href="https://github.com/hal0000#js-contribution-activity-description">View on GitHub ↗</a>
+        </div>
+      </div>
+      <div class="activity-calendar" id="activity-calendar" role="img" aria-label="GitHub contribution calendar" hidden>
+        <div class="activity-months" id="activity-months" aria-hidden="true"></div>
+        <div class="activity-weeks" id="activity-weeks" aria-hidden="true"></div>
+      </div>
+      <a id="activity-backup" class="activity-backup" href="https://github.com/hal0000#js-contribution-activity-description" hidden>
+        <img alt="GitHub contributions over the last 31 days" width="1200" height="420" loading="lazy"
+          src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hal0000&amp;hide_border=true&amp;hide_title=true&amp;bg_color=111a17&amp;color=d1e5d9&amp;line=70d8a2&amp;point=9aeabb&amp;area=true">
+      </a>
+      <div class="activity-key" id="activity-key" aria-hidden="true" hidden>
+        <span>Less</span><i data-level="0"></i><i data-level="1"></i><i data-level="2"></i><i data-level="3"></i><i data-level="4"></i><span>More</span>
+      </div>
+      <noscript><p><a href="https://github.com/hal0000#js-contribution-activity-description">Open the live contribution graph on GitHub</a></p></noscript>
+    </section>
+
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="work-header">
+        <h2 id="work-title">Selected work</h2>
+        <nav class="work-jumps" aria-label="Jump to a project">
+          <a href="#eve">EVE Browser</a>
+          <a href="#storm">Storm Warfare</a>
+          <a href="#digitoy">Digitoy Games</a>
+        </nav>
+      </div>
+
+      <article class="eve" id="eve" aria-labelledby="eve-title">
+        <div class="eve-intro">
+          <p class="meta">Volucap · Current work</p>
+          <h3 id="eve-title">EVE Browser</h3>
+          <p>I lead engineering for EVE Browser, spanning backend services, Unity and native clients, volumetric media, and cross-platform delivery.</p>
+          <a href="https://volucap.com/">Volucap ↗</a>
+        </div>
+        <dl class="scope">
+          <div>
+            <dt>Backend &amp; DevOps</dt>
+            <dd>TypeScript and JavaScript services, shared API contracts, CI/CD, deployments and release operations.</dd>
+          </div>
+          <div>
+            <dt>Unity &amp; volumetric media</dt>
+            <dd>Unity/C#, native integrations, codec development and GPU shader work in HLSL and ShaderLab.</dd>
+          </div>
+          <div>
+            <dt>Platforms &amp; distribution</dt>
+            <dd>PICO, PC VR, Steam, Meta Quest and Horizon Store, macOS, iOS, Android and Google Play.</dd>
+          </div>
+          <div>
+            <dt>Agentic engineering</dt>
+            <dd>I use AI agents for codebase investigation, implementation and verification, and own architecture, review and release decisions.</dd>
+          </div>
+        </dl>
+      </article>
+
+      <article class="storm" id="storm" aria-labelledby="storm-title">
+        <figure class="storm-image">
+          <img src="https://stormwarfare.com/images/site-main-welcome_v4.jpg" alt="Official Storm Warfare key art" width="1920" height="1080" loading="lazy">
+        </figure>
+        <div class="storm-body">
+          <p class="meta">Janus Interactive · Jun 2022 – May 2025</p>
+          <h3 id="storm-title">Storm Warfare</h3>
+          <p class="role">Senior Game Developer · UI and tooling engineering</p>
+          <ul class="contributions-list">
+            <li>Designed modular gameplay systems and state machines for turn-based multiplayer.</li>
+            <li>Engineered deterministic client–server synchronization for turn sequencing and consistent game state.</li>
+            <li>Built data-bound Unity UI and production tools for animation and content workflows, profiled performance, and mentored junior engineers.</li>
+          </ul>
+          <div class="store-row storm-stores">
+            <a class="store-link" href="https://store.epicgames.com/en-US/p/storm-warfare-416c11">
+              <img src="https://cdn.jsdelivr.net/npm/simple-icons@16.39.0/icons/epicgames.svg" alt="" width="17" height="17"> Epic Games Store
+            </a>
+            <a class="store-link status-link" href="https://stormwarfare.com/">
+              <img src="https://cdn.jsdelivr.net/npm/simple-icons@16.39.0/icons/steam.svg" alt="" width="17" height="17"> Steam · Coming soon
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <section class="digitoy" id="digitoy" aria-labelledby="digitoy-title">
+        <div class="section-intro">
+          <p class="meta">Nov 2019 – Jun 2022</p>
+          <h3 id="digitoy-title">Digitoy Games</h3>
+          <p class="role">Game Developer · Engine, multiplayer, tools and live games</p>
+        </div>
+        <dl class="digitoy-scope">
+          <div><dt>Engine &amp; rendering</dt><dd>Contributed to the in-house C/C# engine and improved draw calls, frame buffering and shader performance across platforms.</dd></div>
+          <div><dt>Multiplayer &amp; UI</dt><dd>Built client–server synchronization, modular MVVM UI with data binding, and tools for designers and animation.</dd></div>
+          <div><dt>Live delivery</dt><dd>Led development and deployment across eight live multiplayer titles, including weekly content updates and gameplay features.</dd></div>
+        </dl>
+        <h4>Game catalogue</h4>
+        <ul class="game-grid" id="game-grid" aria-label="Digitoy Games store listings"></ul>
+        <noscript><p><a href="https://github.com/hal0000/engineering-portfolio#selected-digitoy-games">Read the game catalogue on GitHub</a></p></noscript>
+      </section>
+    </section>
+
+    <section class="public-work" aria-labelledby="public-work-title">
+      <h2 id="public-work-title">Public code</h2>
+      <a href="https://github.com/hal0000/vCapProject"><strong>Unity Addressables loader</strong><span>Modular XR scenes and asset quality variants ↗</span></a>
+      <a href="https://github.com/hal0000/HapticFeedbackiOS"><strong>Native iOS haptics</strong><span>Swift framework for tactile feedback ↗</span></a>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>Halil Mentes · Computer Engineering, Konya Technical University</p>
+    <nav aria-label="Contact and sources">
+      <a href="https://halilmentes.com/">Portfolio website</a>
+      <a href="https://www.linkedin.com/in/halilmentes/">LinkedIn</a>
+      <a href="https://github.com/hal0000/engineering-portfolio/blob/main/README.md">Markdown</a>
+    </nav>
+  </footer>
+</body>
+</html>
