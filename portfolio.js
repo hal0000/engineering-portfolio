@@ -5,6 +5,7 @@ const dateFormatter = new Intl.DateTimeFormat("en-GB", { dateStyle: "medium", ti
 const monthFormatter = new Intl.DateTimeFormat("en-GB", { month: "short", timeZone: "UTC" });
 const numberFormatter = new Intl.NumberFormat("en-US");
 const downloadFormatter = new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 });
+const estimatedStoreMultiplier = 2;
 const dayMs = 86_400_000;
 
 const rangeButtons = [...document.querySelectorAll("[data-range-button]")];
@@ -126,7 +127,10 @@ function renderGame(game) {
   const genre = document.createElement("p");
   genre.className = "game-genre";
   genre.textContent = game.genre;
-  text.append(name, genre);
+  const estimatedDownloads = document.createElement("p");
+  estimatedDownloads.className = "game-reach";
+  estimatedDownloads.textContent = "~" + downloadFormatter.format(game.googlePlayDownloadFloor * estimatedStoreMultiplier) + " est. across both stores";
+  text.append(name, genre, estimatedDownloads);
   head.append(logo, text);
 
   const row = document.createElement("div");
@@ -158,6 +162,7 @@ function renderGame(game) {
 
 document.getElementById("game-grid").append(...games.map(renderGame));
 const totalDownloads = games.reduce((sum, game) => sum + game.googlePlayDownloadFloor, 0);
-document.getElementById("store-total").textContent = downloadFormatter.format(totalDownloads) + "+";
+document.getElementById("store-total").textContent = "~" + downloadFormatter.format(totalDownloads * estimatedStoreMultiplier);
+document.getElementById("store-play-total").textContent = downloadFormatter.format(totalDownloads) + "+";
 document.getElementById("store-proof").hidden = false;
 startCalendar();
