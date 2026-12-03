@@ -40,7 +40,7 @@ function parseCalendar(payload) {
 }
 
 function renderCalendar(allDays, range) {
-  const days = range === "90" ? allDays.slice(-90) : allDays;
+  const days = allDays.slice(range === "90" ? -90 : -365);
   const offset = new Date(days[0].timestamp).getUTCDay();
   const columns = Math.ceil((days.length + offset) / 7);
   const label = dateFormatter.format(days[0].timestamp) + " – " + dateFormatter.format(days.at(-1).timestamp);
