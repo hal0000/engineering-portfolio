@@ -4,6 +4,7 @@ const contributionApi = "https://github-contributions-api.jogruber.de/v4/hal0000
 const dateFormatter = new Intl.DateTimeFormat("en-GB", { dateStyle: "medium", timeZone: "UTC" });
 const monthFormatter = new Intl.DateTimeFormat("en-GB", { month: "short", timeZone: "UTC" });
 const numberFormatter = new Intl.NumberFormat("en-US");
+const downloadFormatter = new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 });
 const dayMs = 86_400_000;
 
 const rangeButtons = [...document.querySelectorAll("[data-range-button]")];
@@ -133,13 +134,21 @@ function renderGame(game) {
   for (const [id, url] of Object.entries(game.links)) {
     const store = stores[id];
     const link = document.createElement("a");
+    const downloadBand = id === "googleplay" ? downloadFormatter.format(game.googlePlayDownloadFloor) + "+" : "";
     link.className = "store-link";
     link.href = url;
-    link.setAttribute("aria-label", game.name + " on " + store.name);
+    const label = game.name + " on " + store.name;
+    link.setAttribute("aria-label", downloadBand ? label + ", " + downloadBand + " downloads" : label);
     const icon = new Image(16, 16);
     icon.alt = "";
     icon.src = iconBase + store.icon + ".svg";
     link.append(icon, document.createTextNode(store.name));
+    if (downloadBand) {
+      const downloads = document.createElement("span");
+      downloads.className = "store-downloads";
+      downloads.textContent = downloadBand;
+      link.append(downloads);
+    }
     row.append(link);
   }
 
@@ -148,4 +157,7 @@ function renderGame(game) {
 }
 
 document.getElementById("game-grid").append(...games.map(renderGame));
+const totalDownloads = games.reduce((sum, game) => sum + game.googlePlayDownloadFloor, 0);
+document.getElementById("store-total").textContent = downloadFormatter.format(totalDownloads) + "+";
+document.getElementById("store-proof").hidden = false;
 startCalendar();

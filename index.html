@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Halil Mentes leads engineering for EVE Browser at Volucap. Live GitHub activity, technical work, and shipped games.">
+  <meta name="description" content="Halil Mentes leads engineering for EVE Browser at Volucap. Full-stack software, agentic engineering, volumetric media, and shipped games.">
   <meta name="theme-color" content="#111a17">
   <title>Halil Mentes · Engineering Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,7 +17,7 @@
   <header class="masthead wrap">
     <div>
       <h1>Halil Mentes</h1>
-      <p>Full-stack XR and platform engineering</p>
+      <p>Lead Software Engineer &amp; Technical Architect</p>
     </div>
     <nav aria-label="Portfolio navigation">
       <a href="#work">Work</a>
@@ -68,30 +68,54 @@
 
       <article class="eve" id="eve" aria-labelledby="eve-title">
         <div class="eve-intro">
-          <p class="meta">Volucap · Current work</p>
+          <p class="meta">Volucap · EVE Browser Engineering Lead</p>
           <h3 id="eve-title">EVE Browser</h3>
-          <p>I lead engineering for EVE Browser, spanning backend services, Unity and native clients, volumetric media, and cross-platform delivery.</p>
-          <a href="https://volucap.com/">Volucap ↗</a>
+          <p>I lead engineering for EVE Browser end to end. Since March 2026 my scope has covered architecture, backend and creator tools, Unity and native clients, volumetric media and cross-platform delivery.</p>
+          <p>I built the agentic engineering workflow I use to carry this scope, from defining contracts to reviewing changes and validating releases.</p>
+          <div class="eve-jumps"><a href="#agentic">Agentic engineering ↘</a><a href="#stack">Technical stack ↘</a></div>
         </div>
-        <dl class="scope">
-          <div>
-            <dt>Backend &amp; DevOps</dt>
-            <dd>TypeScript and JavaScript services, shared API contracts, CI/CD, deployments and release operations.</dd>
-          </div>
-          <div>
-            <dt>Unity &amp; volumetric media</dt>
-            <dd>Unity/C#, native integrations, codec development and GPU shader work in HLSL and ShaderLab.</dd>
-          </div>
-          <div>
-            <dt>Platforms &amp; distribution</dt>
-            <dd>PICO, PC VR, Steam, Meta Quest and Horizon Store, macOS, iOS, Android and Google Play.</dd>
-          </div>
-          <div>
-            <dt>Agentic engineering</dt>
-            <dd>I use AI agents for codebase investigation, implementation and verification, and own architecture, review and release decisions.</dd>
-          </div>
-        </dl>
+        <div>
+          <h4 class="minor-heading">What I built</h4>
+          <dl class="scope">
+            <div>
+              <dt>Creator workflows and media delivery</dt>
+              <dd>Package import, scene preview and protected delivery for multi-asset volumetric scenes.</dd>
+            </div>
+            <div>
+              <dt>Unity, native playback and GPU shaders</dt>
+              <dd>Integrated native C++ codecs and optimized geometry upload and real-time playback with HLSL, ShaderLab and physical-device profiling.</dd>
+            </div>
+            <div>
+              <dt>Identity, commerce and analytics</dt>
+              <dd>Engineered account access, subscriptions, Patreon entitlements and native receipt handling. Shipped access-controlled audience, installation and commerce reporting.</dd>
+            </div>
+            <div>
+              <dt>Platform builds and validation</dt>
+              <dd>Developed Windows and Steam PCVR, macOS, Meta Quest, PICO, Android and iOS build and integration paths. Verified runtime and upgrade behavior on physical XR hardware.</dd>
+            </div>
+          </dl>
+        </div>
       </article>
+      <section class="case-section" id="agentic" aria-labelledby="agentic-title">
+        <h3 id="agentic-title">Agentic engineering</h3>
+        <p>I define the architecture and interfaces, scope parallel agent work, and decide what ships. Reusable context carries decisions and validation evidence between tasks.</p>
+        <dl class="detail-grid">
+          <div><dt>Plan and delegate</dt><dd>Define component boundaries, acceptance criteria and relevant repo context before work begins.</dd></div>
+          <div><dt>Review and integrate</dt><dd>Coordinate scoped changes across agents, validate interfaces and review the integrated code.</dd></div>
+          <div><dt>Verify and release</dt><dd>Use automated regression gates, platform builds, device checks and revision-specific release evidence.</dd></div>
+        </dl>
+      </section>
+      <section class="case-section" id="stack" aria-labelledby="stack-title">
+        <h3 id="stack-title">Technical stack</h3>
+        <dl class="detail-grid">
+          <div><dt>Services and contracts</dt><dd>TypeScript, Node.js, Express, Prisma, Protobuf, OIDC and .NET contract tooling.</dd></div>
+          <div><dt>Web and data</dt><dd>React, Next.js, React Query, MariaDB, Redis and ClickHouse.</dd></div>
+          <div><dt>Real-time media</dt><dd>Unity, C#, C++, URP, HLSL and ShaderLab. Native codecs, decoding and geometry upload.</dd></div>
+          <div><dt>Infrastructure and release</dt><dd>Docker, GitHub Actions, CI/CD, Cloudflare Workers, object storage and CDN delivery.</dd></div>
+          <div><dt>XR and native integration</dt><dd>OpenXR, Meta and PICO platform SDKs, Steamworks, ARKit, ARCore and platform-specific build tooling.</dd></div>
+          <div><dt>Release evidence</dt><dd>Production web and backend delivery. Device validation, development builds and store-test candidates are tracked per client platform.</dd></div>
+        </dl>
+      </section>
 
       <article class="storm" id="storm" aria-labelledby="storm-title">
         <figure class="storm-image">
@@ -129,9 +153,21 @@
           <div><dt>Live delivery</dt><dd>Led development and deployment across eight live multiplayer titles, including weekly content updates and gameplay features.</dd></div>
         </dl>
         <h4>Game catalogue</h4>
+        <p class="store-proof" id="store-proof" hidden><strong id="store-total"></strong><span>combined Google Play downloads across these seven titles</span></p>
         <ul class="game-grid" id="game-grid" aria-label="Digitoy Games store listings"></ul>
         <noscript><p><a href="https://github.com/hal0000/engineering-portfolio#selected-digitoy-games">Read the game catalogue on GitHub</a></p></noscript>
+        <p class="store-method">Google Play’s published per-title download bands, checked 3 December 2026. The aggregate sums the lower bands. Apple’s exact download data is available through <a href="https://developer.apple.com/help/app-store-connect-analytics/reference/metrics-definitions/">App Store Connect Analytics</a>.</p>
       </section>
+    </section>
+
+    <section class="case-section game-implemented" id="game-systems" aria-labelledby="game-systems-title">
+      <h2 id="game-systems-title">Game systems implemented</h2>
+      <dl class="detail-grid">
+        <div><dt>Multiplayer and sessions</dt><dd>Client–server synchronization, turn-based state machines, real-time networking, lobbies, matchmaking and session recovery.</dd></div>
+        <div><dt>Progression and live events</dt><dd>Player progression, leaderboards, achievements, daily rewards, onboarding and limited-time content.</dd></div>
+        <div><dt>Economy and monetization</dt><dd>Virtual currencies, shops, in-app purchase integration and rewarded ads.</dd></div>
+        <div><dt>Game UI and tools</dt><dd>Data-bound UI, MVVM frameworks, designer and animation tools, profiling and rendering optimization.</dd></div>
+      </dl>
     </section>
 
     <section class="public-work" aria-labelledby="public-work-title">

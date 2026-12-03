@@ -13,7 +13,7 @@ export const iconBase = "https://cdn.jsdelivr.net/npm/simple-icons@16.39.0/icons
 
 export const games = [
   {
-    name: "Okey Extra", genre: "Multiplayer tile game",
+    name: "Okey Extra", googlePlayDownloadFloor: 1_000_000, genre: "Multiplayer tile game",
     logo: portfolioAssets + "okeyextra-logo.jpg",
     links: {
       googleplay: googlePlay + "okeyextra",
@@ -22,7 +22,7 @@ export const games = [
     },
   },
   {
-    name: "101 Okey Extra", genre: "Multiplayer tile game",
+    name: "101 Okey Extra", googlePlayDownloadFloor: 1_000_000, genre: "Multiplayer tile game",
     logo: portfolioAssets + "101extra-logo.jpg",
     links: {
       googleplay: googlePlay + "yuzbirextra",
@@ -31,7 +31,7 @@ export const games = [
     },
   },
   {
-    name: "Gin Rummy Extra", genre: "Multiplayer card game",
+    name: "Gin Rummy Extra", googlePlayDownloadFloor: 1_000_000, genre: "Multiplayer card game",
     logo: portfolioAssets + "ginrummyextra-logo.jpg",
     links: {
       googleplay: googlePlay + "ginrummy",
@@ -39,7 +39,7 @@ export const games = [
     },
   },
   {
-    name: "Can Okey", genre: "Multiplayer tile game",
+    name: "Can Okey", googlePlayDownloadFloor: 100_000, genre: "Multiplayer tile game",
     logo: portfolioAssets + "canokey-logo.jpg",
     links: {
       googleplay: googlePlay + "canokey",
@@ -47,7 +47,7 @@ export const games = [
     },
   },
   {
-    name: "Poker Extra", genre: "Multiplayer Texas Hold’em",
+    name: "Poker Extra", googlePlayDownloadFloor: 100_000, genre: "Multiplayer Texas Hold’em",
     logo: portfolioAssets + "pokerextra-logo.jpg",
     links: {
       googleplay: googlePlay + "pokerextra",
@@ -55,7 +55,7 @@ export const games = [
     },
   },
   {
-    name: "Tekel Okey", genre: "Multiplayer tile game",
+    name: "Tekel Okey", googlePlayDownloadFloor: 100_000, genre: "Multiplayer tile game",
     logo: portfolioAssets + "tekel-logo.jpg",
     links: {
       googleplay: googlePlay + "tekelokey2",
@@ -63,7 +63,7 @@ export const games = [
     },
   },
   {
-    name: "Rakkip Okey", genre: "Multiplayer tile game",
+    name: "Rakkip Okey", googlePlayDownloadFloor: 100_000, genre: "Multiplayer tile game",
     logo: portfolioAssets + "rakkip-logo.jpg",
     links: { googleplay: googlePlay + "rakkip" },
   },
